@@ -8,3 +8,4 @@ Bienvenido a la wiki de TEC_Gallery
 
 [Algoritmos Desarrollados](https://github.com/Kendall2300/TEC_Gallery/wiki/Algoritmos-Desarrollados)
 
+[Problemas reportados dentro de la app](https://github.com/Kendall2300/TEC_Gallery/issues)
