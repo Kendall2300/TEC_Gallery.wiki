@@ -1,4 +1,6 @@
-Bienvenido a la wiki de TEC_Gallery
+Bienvenido a la wiki de **TEC_Gallery**
+
+Desde aquí podrás acceder a las diferentes partes que te llevarán a la documentación del proyecto
 
 [Descripción del Trabajo](https://github.com/Kendall2300/TEC_Gallery/wiki/Descripci%C3%B3n-del-trabajo)
 
