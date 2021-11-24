@@ -10,4 +10,4 @@ Como en cualquier aplicación el usuario puede moverse entre las imágenes, dond
 * Tamaño de la imagen.
 * Descripción.
 
-Se busca crear una aplicación que sea capaz de anteponerse a la perdida de información, por lo que se buscará implementar un sistema de almacenamiento conocido como Raid 5, el cual conseguirá anteponerse a lo mencionado anteriormente.
+Se busca crear una aplicación que sea capaz de anteponerse a la perdida de información, por lo que se buscará implementar un sistema de almacenamiento conocido como Raid 5, el cual conseguirá enfrentarse al problema antes mencionado.
