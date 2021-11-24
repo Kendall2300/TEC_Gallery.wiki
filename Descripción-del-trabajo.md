@@ -1,8 +1,8 @@
 # Problema
 
-Se desea desarrollar una aplicación de galería, en donde se busca almacenar imágenes para múltiples usuarios; donde cada usuario puede tener la cantidad de imágenes que desee el usuario, tambén debe permitir que solo dicho usuario pueda acceder a las imágenes de su galería, por lo anterior es necesario que cada usuario pueda autenticarse.
+Se desea desarrollar una aplicación de galería, en donde se busca almacenar imágenes para múltiples usuarios; donde cada usuario puede tener la cantidad de imágenes que desee el usuario, también debe permitir que solo dicho usuario pueda acceder a las imágenes de su galería, por lo anterior es necesario que cada usuario pueda autenticarse.
 
-Como en cualquier aplicación el usuario puede moverse entre las imágenes, donde podrá revisar la metadata correspondiente a dicha imágen; cabe destacar que la metadata de cada archivo consta con la siguiente información:
+Como en cualquier aplicación el usuario puede moverse entre las imágenes, donde se podrá revisar la metadata correspondiente a cada imagen así como editarla; cabe destacar que la metadata de cada archivo consta con la siguiente información editable:
 
 * Nombre de imagen.
 * Autor.
@@ -10,8 +10,4 @@ Como en cualquier aplicación el usuario puede moverse entre las imágenes, dond
 * Tamaño de la imagen.
 * Descripción.
 
-------------------------------------------
-cual posee la capacidad de recuperar sus datos ante los posibles fallos o perdidas de información así como utilizando un algoritmo que permita comprimir las imágenes para guardarlas.
-
-### Consideraciones
-* Cada usuario debe autenticarse al ingresar al sistema.
+Se busca crear una aplicación que sea capaz de anteponerse a la perdida de información, por lo que se buscará implementar un sistema de almacenamiento conocido como Raid 5, el cual conseguirá anteponerse a lo mencionado anteriormente.
