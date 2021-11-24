@@ -2,4 +2,9 @@ Bienvenido a la wiki de TEC_Gallery
 
 [Descripción del Trabajo](https://github.com/Kendall2300/TEC_Gallery/wiki/Descripci%C3%B3n-del-trabajo)
 
+[Diagrama de Clases](https://github.com/Kendall2300/TEC_Gallery/wiki/Diagrama-de-clases)
+
+[Estructuras de Datos Desarrollados](https://github.com/Kendall2300/TEC_Gallery/wiki/Estructuras-de-datos-desarrolladas)
+
+[Algoritmos Desarrollados](https://github.com/Kendall2300/TEC_Gallery/wiki/Algoritmos-Desarrollados)
 
