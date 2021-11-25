@@ -9,5 +9,3 @@ En este trabajo se ha utilizado la estructura del Bson y el Json para mandar inf
 Para este proyecto se emplearon los Array para guardar información referente a los String que corresponden a los discos o stripes que existen en el Raid 5.
 
 ![Array](https://media.discordapp.net/attachments/896807823734898739/913221321083715634/unknown.png)
-
-## Vector //revisando\\
