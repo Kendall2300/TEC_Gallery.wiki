@@ -11,3 +11,5 @@ Desde aquí podrás acceder a las diferentes partes que te llevarán a la docume
 [Algoritmos Desarrollados](https://github.com/Kendall2300/TEC_Gallery/wiki/Algoritmos-Desarrollados)
 
 [Problemas reportados dentro de la app](https://github.com/Kendall2300/TEC_Gallery/issues)
+
+[Bibliografía](https://github.com/Kendall2300/TEC_Gallery/wiki/Bibliograf%C3%ADa)
