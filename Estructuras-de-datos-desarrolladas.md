@@ -1,4 +1,4 @@
-## Bson and Json
+## Bson
 
 En este trabajo se ha utilizado la estructura del Bson y el Json para mandar información a la base de datos y de la base de datos a la consola de la aplicación, para así poder revisar si el usuario se ha autenticado correctamente y también recuperar la metadata propia de cada imagen.
 
