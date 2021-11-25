@@ -13,3 +13,5 @@ Desde aquí podrás acceder a las diferentes partes que te llevarán a la docume
 [Problemas reportados dentro de la app](https://github.com/Kendall2300/TEC_Gallery/issues)
 
 [Bibliografía](https://github.com/Kendall2300/TEC_Gallery/wiki/Bibliograf%C3%ADa)
+
+[DevOps](https://dev.azure.com/Proyectos3Datos2/Proyecto3_Datos2_)
