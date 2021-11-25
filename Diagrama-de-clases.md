@@ -1,1 +1,1 @@
-wdad
+![Diagrama](https://github.com/Kendall2300/TEC_Gallery/blob/main/SVG/Tec_Gallery.svg)
